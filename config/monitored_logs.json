@@ -1,0 +1,66 @@
+{
+  "comment": "Конфигурация для мониторинга лог-файлов на бэкенде",
+  "csv_classification_file": "app/logs/anomalies_problems.csv",
+  "monitored_files": [
+    {
+      "file_path": "app/logs/app_server1_log.txt",
+      "file_name": "app_server1_log",
+      "enabled": true,
+      "description": "Application Server 1"
+    },
+    {
+      "file_path": "app/logs/app_server2_log.txt",
+      "file_name": "app_server2_log",
+      "enabled": true,
+      "description": "Application Server 2"
+    },
+    {
+      "file_path": "app/logs/db_server_log.txt",
+      "file_name": "db_server_log",
+      "enabled": true,
+      "description": "Database Server"
+    },
+    {
+      "file_path": "app/logs/web_server_log.txt",
+      "file_name": "web_server_log",
+      "enabled": true,
+      "description": "Web Server"
+    },
+    {
+      "file_path": "app/logs/backup_server_log.txt",
+      "file_name": "backup_server_log",
+      "enabled": true,
+      "description": "Backup Server"
+    },
+    {
+      "file_path": "app/logs/storage_system_log.txt",
+      "file_name": "storage_system_log",
+      "enabled": true,
+      "description": "Storage System"
+    },
+    {
+      "file_path": "app/logs/firewall_log.txt",
+      "file_name": "firewall_log",
+      "enabled": true,
+      "description": "Firewall"
+    },
+    {
+      "file_path": "app/logs/router_log.txt",
+      "file_name": "router_log",
+      "enabled": true,
+      "description": "Router"
+    },
+    {
+      "file_path": "app/logs/switch1_log.txt",
+      "file_name": "switch1_log",
+      "enabled": true,
+      "description": "Network Switch 1"
+    },
+    {
+      "file_path": "app/logs/switch2_log.txt",
+      "file_name": "switch2_log",
+      "enabled": true,
+      "description": "Network Switch 2"
+    }
+  ]
+}
